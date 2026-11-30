@@ -40,6 +40,7 @@ You’re welcome to open a Pull Request or create an Issue — every contributio
     - Decision Table Testing
     - Graph Coverage
 - Human Base
+- [QA-ace ISTQB Glossary](https://qa-ace.com/en/glossary) - Free reference for test design terms such as equivalence partitioning and boundary value analysis.
 
 ## [Naming Standards](https://dzone.com/articles/7-popular-unit-test-naming)
 - MethodName_StateUnderTest_ExpectedBehavior
