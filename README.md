@@ -41,6 +41,7 @@ You’re welcome to open a Pull Request or create an Issue — every contributio
     - Graph Coverage
 - Human Base
 - [QA-ace ISTQB Glossary](https://qa-ace.com/en/glossary) - Free reference for test design terms such as equivalence partitioning and boundary value analysis.
+- [How to test discounts and coupon stacking at checkout](https://proofskiff.com/test-checkout-discount-coupon-stacking/) - Four staging scenarios: stacking on eligible lines, a mutually exclusive coupon, amounts around a minimum spend, and a consumed single-use coupon.
 
 ## [Naming Standards](https://dzone.com/articles/7-popular-unit-test-naming)
 - MethodName_StateUnderTest_ExpectedBehavior
